@@ -12,4 +12,4 @@
 
 Щоб увімкнути сторінку: Settings → Pages → Deploy from a branch → `main`, `/ (root)` → Save.
 
-Попередня версія (29.12 · 9) лишилася за адресою `/classic/` і в гілці `previous-version`.
+Попередні версії: `/v10/` (гілка `version-10`) і `/classic/` (29.12 · 9, гілка `previous-version`).
