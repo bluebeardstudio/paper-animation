@@ -12,4 +12,4 @@
 
 Щоб увімкнути сторінку: Settings → Pages → Deploy from a branch → `main`, `/ (root)` → Save.
 
-Попередні версії: `/v16/` (гілка `version-16`), `/v15/` (гілка `version-15`), `/v14/` (гілка `version-14`), `/v13/` (гілка `version-13`), `/v12/` (гілка `version-12`), `/v11/` (гілка `version-11`), `/v10/` (гілка `version-10`) і `/classic/` (29.12 · 9, гілка `previous-version`).
+Попередні версії: `/v17/` (гілка `version-17`), `/v16/` (гілка `version-16`), `/v15/` (гілка `version-15`), `/v14/` (гілка `version-14`), `/v13/` (гілка `version-13`), `/v12/` (гілка `version-12`), `/v11/` (гілка `version-11`), `/v10/` (гілка `version-10`) і `/classic/` (29.12 · 9, гілка `previous-version`).
